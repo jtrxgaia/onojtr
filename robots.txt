@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jtrxgaia.github.io/onojtr/sitemap.xml
